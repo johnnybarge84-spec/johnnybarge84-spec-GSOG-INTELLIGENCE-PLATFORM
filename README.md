@@ -1,0 +1,1 @@
+# johnnybarge84-spec-GSOG-INTELLIGENCE-PLATFORM
